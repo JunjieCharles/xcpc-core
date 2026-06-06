@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xcpc"
+version = "0.1.0"
+description = "Reusable XCPC standings models, data sources, and parsers."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "PyYAML>=6.0",
+  "requests>=2.31",
+]
+
+[project.optional-dependencies]
+pdf = ["pdfplumber>=0.10"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["xcpc*"]
